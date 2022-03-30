@@ -3,11 +3,10 @@
 
 Hello, this is the Getaway game! The developers are:
 
-Shahd Metwally
-Jennifer Hälgh
-Dimitrios Pokkias
 Anasha Sarker
+Dimitrios Pokkias
 Elias Samantzis
+Jennifer Hälgh
 Sadhana Anandan 
-
+Shahd Metwally
 
