@@ -1,7 +1,7 @@
 # Welcome to the group-11 wiki!
 ***
 
-Hello, this is the Getaway game! The developers are:
+Hello! The developers are:
 
 Anasha Sarker,
 Dimitrios Pokkias,
