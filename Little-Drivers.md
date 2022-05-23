@@ -19,4 +19,8 @@ Our project was split into 5 phases: [Research and Set Up](https://github.com/DI
 
 In this section, you can read about our agreements as a team. This includes our communication methods when it comes to disagreements and meeting times. What we agreed upon as a group in terms of the outcome we expect from this project. With this we ensure transparency and we can always come back to this whenever needed. 
 
+***
 
+# **💡[GUIDE](https://github.com/DIT113-V22/group-11/wiki/Instructions)**
+
+By going to this section you can read the instructions to use our application. You will get a simple guide to our application and some sneak peek images of our product!
