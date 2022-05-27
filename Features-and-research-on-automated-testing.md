@@ -5,6 +5,5 @@
 5. The system shall warn the user when they are close to an object. (FR)
 6. The system should show the warning pop-up message until the car moves away from the obstacle. (NFR)
 7. The system shall give the users the option to turn on and off the obstacle avoidance. (FR) 
-8. The system shall be able to run automated tests to make sure the application runs smoothly. (NFR) 
-9. The system shall allow the users to pick from 4 different designs of the screen. (NFR)
-10. The system shall allow the users to increase and decrease the speed of the car by an interval of 10. (FR)
+8. The system shall allow the users to pick from 4 different designs of the screen. (NFR)
+9. The system shall allow the users to increase and decrease the speed of the car by an interval of 10. (FR)
