@@ -2,12 +2,18 @@
 ***
 
 Hello! We are the developers of Little Drivers 🎮:
-Anasha Sarker
-Dimitrios Pokkias
-Elias Samantzis
-Jennifer Hälgh
-Sadhana Anandan
-Shahd Metwally
+
+Anasha Sarker: gussarkean@student.gu.se
+
+Dimitrios Pokkias: guspokdi@student.gu.se
+
+Elias Samantzis: gussamanel@student.gu.se
+
+Jennifer Hälgh: gushalgje@student.gu.se
+
+Sadhana Anandan: gusanandsa@student.gu.se
+
+Shahd Metwally: gusmetwsh@student.gu.se
 
 ***
 ## **🗒 OUR PLAN**
