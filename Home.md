@@ -18,7 +18,7 @@ Shahd Metwally: gusmetwsh@student.gu.se
 ***
 ## **🗒 OUR PLAN**
 
-Our project was split into 4 phases: [Research and Set Up](https://github.com/DIT113-V22/group-11/wiki/Research-and-Setup), [Joystick and Camera Feed](https://github.com/DIT113-V22/group-11/wiki/Joystick-and-Camera-Feed), [Features](https://github.com/DIT113-V22/group-11/wiki/Features-and-research-on-automated-testing), and [Automated Tests](https://github.com/DIT113-V22/group-11/wiki/Testing-and-Documentation). 
+Our project was split into 4 phases: [Research and Set Up](https://github.com/DIT113-V22/group-11/wiki/Research-and-Setup), [Joystick and Camera Feed](https://github.com/DIT113-V22/group-11/wiki/Joystick-and-Camera-Feed), [Features](https://github.com/DIT113-V22/group-11/wiki/Features), and [Automated Tests](https://github.com/DIT113-V22/group-11/wiki/Automated-Tests). 
 
 ***
 ## **📜[TEAM AGREEMENT](https://github.com/DIT113-V22/group-11/wiki/Team-Agreement)**
