@@ -29,4 +29,10 @@ In this section, you can read about our agreements as a team. This includes our 
 
 ## **💡[GUIDE](https://github.com/DIT113-V22/group-11/wiki/Instructions)**
 
-By viewing this section you can read the instructions to use our application. You will get a simple guide to our application and some sneak peek images of our product!
+By viewing this section you can read the instructions to use our application. You will get a simple guide to our application and some sneak peek images of our product! In addition to that, you can visualize our project better by [clicking here](https://youtu.be/UY2wNPTg5l4) to view our demo video.
+
+***
+
+## ** [README.md](https://github.com/DIT113-V22/group-11#readme) **
+
+If you want to read more about our project you can click the link and get directed to our repository's readMe.
