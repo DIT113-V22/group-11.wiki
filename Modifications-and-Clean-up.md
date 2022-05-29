@@ -1,0 +1,6 @@
+1. The system shall operate with no bugs or limitations. (FR)
+2. The system shall have a demo video that explains the project's features and main idea. (FR)
+3. The system shall not have any unnecessary lines of code or documents. (NFR)
+4. The system's software architecture shall be described in the README. (NFR)
+5. The system shall provide the users with a user manual and a wiki. (NFR)
+6. The system shall have a consistent design that reflects the application's purpose and theme. (NFR)
