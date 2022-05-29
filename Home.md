@@ -33,6 +33,6 @@ By viewing this section you can read the instructions to use our application. Yo
 
 ***
 
-## ** [README.md](https://github.com/DIT113-V22/group-11#readme) **
+## **👀[README.md](https://github.com/DIT113-V22/group-11#readme)**
 
 If you want to read more about our project you can click the link and get directed to our repository's readMe.
